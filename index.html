@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <!-- Core Meta -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Fractals — All-Scales Nested Universes | Every Object Contains a Cosmos</title>
+  <meta name="description" content="Every object at every scale contains a black hole core with a seeded universe. Atoms, people, planets, stars—all recursive. Consciousness is local by default but potentially connectable. Self-bootstrapping cosmos with no external creator." />
+
+  <!-- Keywords -->
+
+  <meta name="keywords" content="fractals, nested universes, recursive cosmology, black hole cores, all scales, consciousness recursion, self-bootstrapping, panpsychism, internalization, seeded universes, temporal charge" />
+
+  <!-- Author / Dates -->
+
+  <meta name="author" content="Tristan White" />
+  <meta name="date" content="2026-01-22" />
+  <meta name="dcterms.created" content="2026-01-22" />
+
+  <!-- Canonical -->
+
+  <link rel="canonical" href="https://fractals.plnt.earth/" />
+
+  <!-- Open Graph -->
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://fractals.plnt.earth/" />
+  <meta property="og:title" content="Fractals — All-Scales Nested Universes" />
+  <meta property="og:description" content="Every object contains a universe. Atoms, people, planets, stars. All nested infinitely. Consciousness local by default, but connectable. Self-bootstrapping cosmos." />
+  <meta property="og:site_name" content="Temporal Charge Framework" />
+  <meta property="article:published_time" content="2026-01-22" />
+  <meta property="article:author" content="Tristan White" />
+  <meta property="article:tag" content="fractals" />
+  <meta property="article:tag" content="nested universes" />
+  <meta property="article:tag" content="recursion" />
+
+  <!-- Twitter -->
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://fractals.plnt.earth/" />
+  <meta name="twitter:title" content="Fractals — Every Object Contains a Universe" />
+  <meta name="twitter:description" content="All-scales nested universes. Atoms, people, planets, stars. Recursive. Self-bootstrapping. Consciousness connectable across scales." />
+  <meta name="twitter:site" content="@plntearth" />
+  <meta name="twitter:creator" content="@plntearth" />
+
+  <!-- Robots -->
+
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="googlebot" content="index, follow" />
+
+  <!-- Structured Data -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Fractals — All-Scales Nested Universes",
+    "alternativeHeadline": "Every Object Contains a Black Hole Core with a Seeded Universe",
+    "description": "Framework proposing that all objects at all scales (atoms, molecules, cells, people, planets, stars) contain black hole cores seeded with daughter universes. Consciousness is locally compartmentalized but potentially connectable. The cosmos is self-bootstrapping with no external creator.",
+    "author": {
+      "@type": "Person",
+      "name": "Tristan White",
+      "url": "https://x.com/plntearth"
+    },
+    "datePublished": "2026-01-22",
+    "publisher": {
+      "@type": "Organization",
+      "name": "plnt.earth"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://fractals.plnt.earth/"
+    },
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  }
+  </script>
+
+  <!-- Favicon -->
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzdjM2FlZCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2Y1OWUwYiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxjaXJjbGUgY3g9IjE2IiBjeT0iMTYiIHI9IjE2IiBmaWxsPSIjMGIwZjE5Ii8+PHRleHQgeD0iMTYiIHk9IjIyIiBmb250LXNpemU9IjE4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ1cmwoI2cpIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiPkY8L3RleHQ+PC9zdmc+" />
+
+  <style>
+    :root{
+      --bg:#0b0f19;
+      --panel:#121827;
+      --ink:#e6e8ee;
+      --muted:#a3acc2;
+      --accent:#7c3aed;
+      --accent-2:#f59e0b;
+      --rule:#2a3348;
+      --code:#0e1422;
+      --link:#9aa8ff;
+      --maxw:980px;
+    }
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg:#ffffff;
+        --panel:#f6f7fb;
+        --ink:#0f1222;
+        --muted:#4a546e;
+        --rule:#e4e7f0;
+        --code:#f1f3f9;
+        --link:#2b59ff;
+      }
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:
+        radial-gradient(1200px 800px at 20% -10%, rgba(124,58,237,.08), transparent 45%),
+        radial-gradient(1000px 700px at 110% 10%, rgba(245,158,11,.08), transparent 40%),
+        var(--bg);
+      color:var(--ink);
+      font:16px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+    }
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:48px 20px 96px}
+    header{text-align:center;margin-bottom:32px}
+    .logo{
+      font-size:clamp(48px,8vw,72px);
+      font-weight:800;
+      letter-spacing:2px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      display:inline-block;
+      margin-bottom:12px;
+    }
+    h1{margin:0 0 8px;font-size:clamp(24px,4vw,36px);line-height:1.2;font-weight:600}
+    .subtitle{color:var(--muted);font-size:15px;max-width:720px;margin:0 auto}
+    .meta{margin-top:8px;color:var(--muted);font-size:14px}
+    nav{margin:26px auto;max-width:720px;text-align:left;background:var(--panel);
+        border:1px solid var(--rule);border-radius:12px;padding:16px 20px}
+    nav a{color:var(--link);text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    nav ul{margin:0;padding-left:18px;list-style:none}
+    nav li{margin:6px 0}
+    nav li:before{content:"→ ";margin-right:8px;opacity:0.5}
+    section{background:rgba(255,255,255,.02);border:1px solid var(--rule);
+        border-radius:16px;padding:24px 20px;margin:18px 0}
+    h2{margin:0 0 8px;font-size:clamp(20px,3.5vw,26px);font-weight:600}
+    h3{margin:16px 0 8px;font-size:18px;font-weight:600}
+    p{margin:10px 0 0}
+    .equation{display:block;margin:12px 0;padding:12px 14px;background:var(--code);
+        border:1px solid var(--rule);border-radius:10px;
+        font-family:ui-monospace,Menlo,Consolas,"Courier New",monospace;overflow:auto;text-align:center}
+    .abstract{font-style:italic;color:var(--muted);padding:12px 0}
+    .callout{padding:14px;border:1px dashed var(--rule);border-radius:12px;background:rgba(245,158,11,.08);margin:12px 0}
+    .deep-dive-marker{
+      padding:16px;
+      border-left:4px solid var(--accent);
+      background:rgba(124,58,237,.08);
+      margin:24px 0;
+      border-radius:8px;
+      font-weight:600;
+      color:var(--accent);
+    }
+    footer{margin-top:26px;color:var(--muted);font-size:13px;text-align:center}
+    table{width:100%;border-collapse:collapse;margin:8px 0}
+    th,td{border:1px solid var(--rule);padding:8px;vertical-align:top;text-align:left}
+    th{background:var(--panel);text-align:left;font-weight:600}
+    code{background:var(--code);padding:1px 4px;border-radius:4px}
+    @media print{body{background:#fff}nav,section{break-inside:avoid}}
+  </style>
+
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">F</div>
+      <h1>Fractals</h1>
+      <div class="subtitle">All-scales nested universes. Every object contains a cosmos. Atoms, people, planets, stars—infinitely recursive.</div>
+      <div class="meta">Tristan White · January 22, 2026 · τ-Framework · Speculative · Recursive</div>
+
+
+  <!-- Core Insight -->
+  <div class="callout" style="margin:24px auto;max-width:720px;text-align:left;">
+    <strong>Core Proposal:</strong> Every object at every scale contains a black hole core with a seeded universe inside it. Atoms have universes. People have universes. Planets have universes. Stars have universes. This nesting continues infinitely inward and outward.
+    <br><br>
+    <strong>Consciousness:</strong> Local by default (you're unaware of universes inside you), but potentially connectable (awareness can bridge scales with knowledge/technology/practice).
+    <br><br>
+    <strong>Origin:</strong> Self-bootstrapping. No external creator. All scales simultaneously create and are created by the scales they contain.
+  </div>
+
+  <nav aria-label="Contents">
+    <ul>
+      <li><a href="#abstract">Abstract</a></li>
+      <li><a href="#intro">1. Introduction — The Simple Idea</a></li>
+      <li><a href="#architecture">2. Nested Architecture</a></li>
+      <li><a href="#consciousness">3. Consciousness Across Scales</a></li>
+      <li><a href="#access">4. Access & Internalization</a></li>
+      <li><a href="#deep-dive">5. Deep Dive Begins Here</a></li>
+      <li><a href="#self-bootstrap">6. Self-Bootstrapping Recursion</a></li>
+      <li><a href="#scale-dynamics">7. Scale Dynamics & Emergence</a></li>
+      <li><a href="#fractal-identity">8. Identity in Fractals</a></li>
+      <li><a href="#implications">9. Implications & Open Questions</a></li>
+      <li><a href="#connections">10. Connection to τ-Framework</a></li>
+      <li><a href="#references">References</a></li>
+    </ul>
+    <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--rule);background:rgba(245,158,11,0.08);padding:12px;border-radius:8px;">
+      <strong>Related:</strong>
+      <a href="https://darkenergy.plnt.earth" style="color:var(--link);font-weight:600;">Dark Energy as Temporal Matter</a> ·
+      <a href="https://time.plnt.earth" style="color:var(--link);font-weight:600;">τ Unification</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section id="abstract">
+    <h2>Abstract</h2>
+    <p class="abstract">
+      We propose that every object at every scale of reality—from subatomic particles to atoms to molecules to cells to organisms to planets to stars to galaxies—contains a black hole core seeded with a daughter universe. This creates a recursive, self-bootstrapping cosmos with no external creator. Consciousness is fundamentally local (you are unaware of the universes nested within you), but potentially connectable across scales through knowledge, technology, or practice. The framework begins with simple introduction and progressively deepens into the mechanics of self-reference, emergence, and recursive identity. This document signals where the shift from introduction to deep dive occurs, allowing readers to engage at their preferred level of complexity.
+    </p>
+  </section>
+
+  <section id="intro">
+    <h2>1. Introduction — The Simple Idea</h2>
+    <p>
+      Start with what you know: A person is made of cells. Cells are made of molecules. Molecules are made of atoms. Atoms have nuclei and electrons. And physicists tell us that at the smallest scales, everything can collapse into black holes.
+    </p>
+    <p>
+      Now flip the question: What if every level—every atom, every cell, every person—contains a black hole core? And what if inside that black hole is a complete, functional universe?
+    </p>
+    <p>
+      That's the fractals proposal.
+    </p>
+
+    <h3>Why This Matters</h3>
+    <p>
+      If true, it reframes everything:
+    </p>
+    <ul>
+      <li>You are not just a collection of atoms. You are a universe unto yourself, containing universes within you.</li>
+      <li>Every person, every object, has access to universes inside them—potentially via internalization, consciousness exploration, or future technology.</li>
+      <li>The boundary between "inside" and "outside" becomes meaningless. What's inside you is as real as what's outside.</li>
+      <li>Consciousness isn't confined to your brain. It's distributed across scales you contain and the scale that contains you.</li>
+    </ul>
+
+    <p>
+      This is not metaphor. It's a literal structural proposal about how reality is organized.
+    </p>
+  </section>
+
+  <section id="architecture">
+    <h2>2. Nested Architecture</h2>
+
+    <h3>The Structure</h3>
+    <p>
+      Imagine concentric nested spheres:
+    </p>
+
+    <table>
+      <tr>
+        <th>Scale</th>
+        <th>Contains Black Hole Core?</th>
+        <th>Seeded Universe Inside?</th>
+        <th>Example</th>
+      </tr>
+      <tr>
+        <td>Subatomic (quarks, etc.)</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Quark universe</td>
+      </tr>
+      <tr>
+        <td>Atomic</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Hydrogen atom universe</td>
+      </tr>
+      <tr>
+        <td>Molecular</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Water molecule universe</td>
+      </tr>
+      <tr>
+        <td>Cellular</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Human cell universe</td>
+      </tr>
+      <tr>
+        <td>Organismal (People, animals)</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Human universe</td>
+      </tr>
+      <tr>
+        <td>Planetary</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Earth universe, Jupiter universe</td>
+      </tr>
+      <tr>
+        <td>Stellar</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Sun universe</td>
+      </tr>
+      <tr>
+        <td>Galactic</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Milky Way universe</td>
+      </tr>
+      <tr>
+        <td>Cosmic (Observable universe)</td>
+        <td>Yes</td>
+        <td>Unknown (we are inside it)</td>
+        <td>Our universe</td>
+      </tr>
+    </table>
+
+    <p>
+      Every row contains the rows below it. You are nested inside an Earth, which is nested inside a Sun, which is nested inside a Galaxy, which is nested inside the observable cosmos. And simultaneously, you contain cells, molecules, atoms, quarks—each with their own universes.
+    </p>
+
+    <h3>Black Hole Cores</h3>
+    <p>
+      Each object's black hole core is stabilized by its relationship to the seeded universe it contains. The core is not a destructive singularity (as in classical black hole physics). Instead, it's a gateway—a structural feature that allows:
+    </p>
+    <ul>
+      <li>Information exchange between the nested universe and the parent scale</li>
+      <li>Temporal/energetic coupling (via τ-framework mechanics)</li>
+      <li>Potential consciousness bridge-building across scales</li>
+    </ul>
+  </section>
+
+  <section id="consciousness">
+    <h2>3. Consciousness Across Scales</h2>
+
+    <h3>Local Compartmentalization</h3>
+    <p>
+      By default, consciousness is <strong>local</strong>. You are aware of:
+    </p>
+    <ul>
+      <li>Your thoughts, emotions, and physical sensations</li>
+      <li>The external world at your scale (people, objects, environments)</li>
+    </ul>
+    <p>
+      You are <strong>not aware</strong> of:
+    </p>
+    <ul>
+      <li>The universes nested inside your cells</li>
+      <li>The consciousness (if any) of those inner universes</li>
+      <li>The fact that you are simultaneously inside a larger universe whose conscious inhabitants are unaware of you</li>
+    </ul>
+
+    <h3>Potential Connectivity</h3>
+    <p>
+      Despite local compartmentalization, connectivity is possible. With:
+    </p>
+    <ul>
+      <li><strong>Knowledge</strong> — Understanding how to access inner universes</li>
+      <li><strong>Technology</strong> — Tools that bridge scales (traversal devices, consciousness amplifiers)</li>
+      <li><strong>Practice</strong> — Meditation, introspection, or consciousness cultivation techniques</li>
+    </ul>
+    <p>
+      ...awareness could potentially bridge across nested scales, allowing you to:
+    </p>
+    <ul>
+      <li>Perceive or interact with universes inside you</li>
+      <li>Become aware of your placement within larger scales</li>
+      <li>Experience reality from multiple nested vantage points simultaneously</li>
+    </ul>
+
+    <p>
+      This is speculative, but it follows logically from the nested structure.
+    </p>
+  </section>
+
+  <section id="access">
+    <h2>4. Access & Internalization</h2>
+
+    <h3>Two Modes of Access</h3>
+
+    <p><strong>A) Metaphorical/Consciousness-Based:</strong></p>
+    <p>
+      Through meditation, introspection, or altered states, consciousness can "access" or perceive inner universes without physical travel. The experience is subjective—you're expanding awareness inward rather than moving spatially.
+    </p>
+
+    <p><strong>B) Literal/Physical:</strong></p>
+    <p>
+      With appropriate knowledge and technology, can every person physically traverse their inner black hole core and enter the nested universe? The framework suggests: <strong>yes, potentially</strong>.
+    </p>
+
+    <h3>Internalization at All Scales</h3>
+    <p>
+      Just as advanced civilizations on planets internalize (building hyperloop networks, creating internal atmospheres), individuals might learn to internalize—creating pathways into their own nested universes.
+    </p>
+    <p>
+      This raises profound questions: What does it mean to "live" partially in a universe you contain? What resources or energy sources exist in inner universes? Can consciousness exist at multiple scales simultaneously?
+    </p>
+
+    <div class="deep-dive-marker">
+      ⚡ DEEP DIVE BEGINS HERE ⚡
+      <br><br>
+      What follows expands significantly in complexity. The introduction above captures the core idea. Below, we explore the mechanics, implications, and paradoxes that emerge from taking fractals seriously.
+    </div>
+  </section>
+
+  <section id="deep-dive">
+    <h2>5. Deep Dive: The Shift to Complexity</h2>
+
+    <p>
+      The simple idea—every object contains a universe—is easy to state. But following it through creates immediate philosophical and physical puzzles:
+    </p>
+
+    <ul>
+      <li>If I contain universes, and those universes contain beings, am I responsible for them?</li>
+      <li>If I'm inside a larger universe, what are its inhabitants responsible for regarding me?</li>
+      <li>How do energy and information flow across scale boundaries?</li>
+      <li>What prevents infinite regression or paradox?</li>
+      <li>Is time the same across nested scales, or does it run differently?</li>
+    </ul>
+
+    <p>
+      The next sections address these questions by examining how self-bootstrapping recursion, emergence, and fractal identity actually work.
+    </p>
+  </section>
+
+  <section id="self-bootstrap">
+    <h2>6. Self-Bootstrapping Recursion</h2>
+
+    <h3>No External Creator</h3>
+    <p>
+      In this model, there is no "first" universe. No external God or parent cosmos that created everything. Instead, the cosmos is self-generating at all scales simultaneously.
+    </p>
+
+    <p>
+      How? Through recursive self-reference:
+    </p>
+
+    <div class="equation">
+      Level N creates (through its structure) the conditions for Level N-1 to exist.
+      <br>
+      Level N-1 creates (through its evolution) the conditions for Level N to emerge.
+      <br>
+      Both create each other in a closed loop.
+    </div>
+
+    <h3>The Bootstrap Condition</h3>
+    <p>
+      This works only if:
+    </p>
+
+    <ol>
+      <li><strong>Information can flow bidirectionally</strong> across scale boundaries (down into nested universes, up into parent scales)</li>
+      <li><strong>Time has special structure</strong> at boundaries (allowing causality to work both ways without paradox)</li>
+      <li><strong>Entropy is globally managed</strong> (nested universes export entropy upward; parent scales seed low-entropy conditions downward)</li>
+      <li><strong>Consciousness/intelligence is distributed</strong> across all scales (preventing any single level from dominating)</li>
+    </ol>
+
+    <p>
+      If these conditions hold, the cosmos is self-sustaining: no creation event needed, no external laws imposed, just recursive mutual generation.
+    </p>
+
+    <h3>τ-Framework Connection</h3>
+    <p>
+      The temporal charge framework (τ = ℏ/E = E/c³) may be precisely the mechanism that enables this recursion. Time as a fundamental quantity allows bidirectional information flow and entropy balancing across scales.
+    </p>
+  </section>
+
+  <section id="scale-dynamics">
+    <h2>7. Scale Dynamics & Emergence</h2>
+
+    <h3>Why Scales Feel Separate</h3>
+    <p>
+      If everything is nested and recursive, why don't we experience it? Why do atoms feel fundamentally different from planets, which feel different from people?
+    </p>
+
+    <p>
+      The answer: <strong>Emergence and decoupling</strong>.
+    </p>
+
+    <p>
+      Each scale operates according to its own effective physics. An atom's black hole core and internal universe don't "interfere" with the atom's chemical behavior. A person's nested universes don't directly affect your moment-to-moment consciousness (unless you actively access them).
+    </p>
+
+    <p>
+      The scales are coupled at their cores but decoupled in their everyday dynamics. This is why reductionism (atoms → molecules → cells → people) works as a practical model, even if it's not the deepest truth.
+    </p>
+
+    <h3>Thresholds & Transitions</h3>
+    <p>
+      At certain scales, new properties emerge:
+    </p>
+
+    <ul>
+      <li><strong>Atoms:</strong> Chemical bonding, valence</li>
+      <li><strong>Molecules:</strong> Geometry, reactivity</li>
+      <li><strong>Cells:</strong> Metabolism, reproduction</li>
+      <li><strong>Organisms:</strong> Behavior, sensation</li>
+      <li><strong>Minds:</strong> Consciousness, self-awareness</li>
+      <li><strong>Societies:</strong> Culture, meaning-making</li>
+    </ul>
+
+    <p>
+      These aren't violations of lower-level physics. They're new patterns that arise when nested scales organize coherently.
+    </p>
+  </section>
+
+  <section id="fractal-identity">
+    <h2>8. Identity in Fractals</h2>
+
+    <h3>What Are "You"?</h3>
+    <p>
+      If you contain universes, and you're inside universes, the question of identity becomes recursive:
+    </p>
+
+    <ul>
+      <li>Are you the collection of atoms that make up your body?</li>
+      <li>Are you the pattern of information that runs in your brain?</li>
+      <li>Are you the universe that exists inside your black hole core?</li>
+      <li>Are you a local manifestation of a larger consciousness spanning the scales that contain you?</li>
+    </ul>
+
+    <p>
+      The answer: <strong>All of the above and more</strong>.
+    </p>
+
+    <p>
+      Identity in a fractal cosmos is multi-layered:
+    </p>
+
+    <ol>
+      <li><strong>Local identity:</strong> You as a coherent being at your scale (what you normally think of as "yourself")</li>
+      <li><strong>Downward identity:</strong> You as the parent universe to countless nested universes inside you</li>
+      <li><strong>Upward identity:</strong> You as a component/cell/thought in a larger consciousness</li>
+      <li><strong>Recursive identity:</strong> You as simultaneously all of these across infinite scales</li>
+    </ol>
+
+    <p>
+      This is not a contradiction. It's a natural consequence of recursive structure.
+    </p>
+
+    <h3>Implications for Ethics, Responsibility, Meaning</h3>
+    <p>
+      If you contain universes with conscious inhabitants, you have a form of responsibility toward them (or vice versa). If you're inside a larger mind, that mind might have responsibility toward you.
+    </p>
+
+    <p>
+      This reframes questions of meaning, purpose, and ethics at every scale.
+    </p>
+  </section>
+
+  <section id="implications">
+    <h2>9. Implications & Open Questions</h2>
+
+    <h3>Observable Consequences (If True)</h3>
+
+    <p><strong>Physics:</strong></p>
+    <ul>
+      <li>Black hole interiors are not singularities but stable universes</li>
+      <li>Information paradox is resolved (information isn't lost; it's transferred to nested universes)</li>
+      <li>Entropy has a recursive structure (can be exported across scales)</li>
+    </ul>
+
+    <p><strong>Consciousness:</strong></p>
+    <ul>
+      <li>Consciousness may be a property of nested structure itself, not just neurons</li>
+      <li>Meditation/introspection may have literal effects (accessing inner universes)</li>
+      <li>Collective consciousness could emerge from scale coherence</li>
+    </ul>
+
+    <p><strong>Civilization:</strong></p>
+    <ul>
+      <li>Internalization becomes the natural evolutionary step for advanced life</li>
+      <li>Purpose shifts from external expansion to internal depth</li>
+      <li>Technology focuses on scale-bridging and consciousness amplification</li>
+    </ul>
+
+    <h3>Unresolved Questions</h3>
+
+    <p style="font-style:italic;color:var(--muted);padding:12px;border-left:3px solid var(--rule);margin:12px 0">
+      <strong>Q1:</strong> How exactly does information flow bidirectionally across scale boundaries without creating paradox?
+    </p>
+
+    <p style="font-style:italic;color:var(--muted);padding:12px;border-left:3px solid var(--rule);margin:12px 0">
+      <strong>Q2:</strong> What prevents infinite regress or infinite loops in recursive causality?
+    </p>
+
+    <p style="font-style:italic;color:var(--muted);padding:12px;border-left:3px solid var(--rule);margin:12px 0">
+      <strong>Q3:</strong> Can consciousness truly exist at all scales, or only at certain thresholds (e.g., above certain complexity)?
+    </p>
+
+    <p style="font-style:italic;color:var(--muted);padding:12px;border-left:3px solid var(--rule);margin:12px 0">
+      <strong>Q4:</strong> How would we test this empirically? What observable predictions can we make?
+    </p>
+
+    <p style="font-style:italic;color:var(--muted);padding:12px;border-left:3px solid var(--rule);margin:12px 0">
+      <strong>Q5:</strong> If true, how would human civilization need to evolve or transform to safely access inner universes?
+    </p>
+  </section>
+
+  <section id="connections">
+    <h2>10. Connection to τ-Framework</h2>
+
+    <p>
+      Fractals is the natural extension of the temporal charge framework:
+    </p>
+
+    <ul>
+      <li><strong>time.plnt.earth:</strong> τ = ℏ/E = E/c³ unifies quantum and relativistic time. Fractals uses this unified time as the mechanism enabling recursive self-reference.</li>
+      <li><strong>darkenergy.plnt.earth:</strong> Dark energy as temporal matter (time at different densities). In fractals, temporal matter is what flows across nested scale boundaries, enabling coherence.</li>
+      <li><strong>manifolddynamics.plnt.earth:</strong> Cross-manifold synchronization. Nested universes synchronize across scales via temporal phase-locking (χ_i coupling).</li>
+      <li><strong>heatdeath.plnt.earth:</strong> τ-stretching and extended existence. Accessing nested universes might be how civilizations extend beyond heat death—by diving inward to universes with fresh low-entropy conditions.</li>
+    </ul>
+
+    <p>
+      Together, these frameworks describe a unified cosmos:
+    </p>
+
+    <ul>
+      <li>Temporal charge (τ) is fundamental</li>
+      <li>Time manifests as temporal matter at different densities</li>
+      <li>Temporal matter enables recursive nesting at all scales</li>
+      <li>Consciousness emerges from nested recursive structure</li>
+      <li>Life and intelligence are strategies for accessing and exploring nested universes</li>
+    </ul>
+  </section>
+
+  <section id="references">
+    <h2>References</h2>
+    <ul>
+      <li>White, T. (2026). Fractals — All-Scales Nested Universes. <em>fractals.plnt.earth</em></li>
+      <li>White, T. (2026). Unified Temporal Framework (τ). <em>time.plnt.earth</em></li>
+      <li>White, T. (2026). Dark Energy as Temporal Matter. <em>darkenergy.plnt.earth</em></li>
+      <li>White, T. (2025). Temporal Manifold Dynamics. <em>manifolddynamics.plnt.earth</em></li>
+      <li>White, T. (2025). Cosmic τ—Extending Life Beyond Heat Death. <em>heatdeath.plnt.earth</em></li>
+      <li>Smolin, L. (1997). <em>The Life of the Cosmos</em>. — Black hole cosmology inspiration.</li>
+      <li>Hofstadter, D. (1979). <em>Gödel, Escher, Bach</em>. — Recursive self-reference and consciousness.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div style="margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid var(--rule);">
+    <a href="https://earth.plnt.earth" style="color:var(--accent);text-decoration:none;font-weight:600;">Earth</a> is the ground beneath all of this. It stays, no matter what changes above.
+  </div>
+
+  <div style="line-height:1.6;max-width:640px;margin:0 auto 24px;">
+    This framework is speculative and exploratory. It proposes a recursive model of reality where every object contains universes, consciousness is distributed across scales, and the cosmos bootstraps itself. <strong>I want to be wrong in specific ways</strong>—ways that are testable and falsifiable.
+  </div>
+
+  <div style="margin-top:16px;">
+    <strong>Explore:</strong>
+    <a href="https://darkenergy.plnt.earth" style="color:var(--link)">Dark Energy</a> ·
+    <a href="https://time.plnt.earth" style="color:var(--link)">Time</a> ·
+    <a href="https://manifolddynamics.plnt.earth" style="color:var(--link)">Manifold</a> ·
+    <a href="https://heatdeath.plnt.earth" style="color:var(--link)">Heat Death</a>
+  </div>
+
+  <div style="margin-top:24px;padding-top:24px;border-top:1px solid var(--rule);">
+    © 2026 · Creative Commons BY-NC-SA 4.0
+  </div>
+</footer>
+
+
+  </div>
+</body>
+</html>
